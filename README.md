@@ -188,12 +188,12 @@ The lab is where the opinions get tested before they become advice.
 <!-- SHIPPED:START -->
 | Merged | Repo | Change |
 | :-- | :-- | :-- |
+| 2026-11-30 | cicd | [image-kev: bump flannel](https://github.com/gregheffner/cicd/pull/221) |
+| 2026-11-30 | cicd | [image-kev: bump argocd](https://github.com/gregheffner/cicd/pull/220) |
+| 2026-11-30 | cicd | [image-kev: bump datadog](https://github.com/gregheffner/cicd/pull/219) |
 | 2026-11-23 | cicd | [Add Article50: Hosting LLMs on My M5 Max (oMLX, OpenCode, 4-bit Qwen)](https://github.com/gregheffner/cicd/pull/218) |
 | 2026-11-21 | cicd | [falco: pin chart 9.2.2 (modern_ebpf) - restore detection on kernel 6.8.0-151](https://github.com/gregheffner/cicd/pull/217) |
 | 2026-10-31 | cicd | [fix(radar): bump body-parser 2.3.0 -> 2.4.0 (CVE-2026-111181)](https://github.com/gregheffner/cicd/pull/215) |
-| 2026-10-23 | cicd | [argocd: repo-server trusts only the fixed CA bundle (eMudhra CVE-2026-111943)](https://github.com/gregheffner/cicd/pull/212) |
-| 2026-10-23 | cicd | [external-secrets: controller trusts only the fixed CA bundle (eMudhra CVE-2026-111943)](https://github.com/gregheffner/cicd/pull/211) |
-| 2026-10-22 | cicd | [nodelocaldns: mount the fixed CA bundle over /etc/ssl/certs (eMudhra CVE-2026-111943)](https://github.com/gregheffner/cicd/pull/210) |
 <!-- SHIPPED:END -->
 
 ---
